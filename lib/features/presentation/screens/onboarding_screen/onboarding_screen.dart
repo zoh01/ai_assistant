@@ -1,5 +1,7 @@
 import 'package:ai_assistance/features/domain/models/onboarding_model.dart';
 import 'package:ai_assistance/features/presentation/screens/home_screen/home_screen.dart';
+import 'package:ai_assistance/features/presentation/screens/onboarding_screen/widgets/dot_indicator.dart';
+import 'package:ai_assistance/features/presentation/screens/onboarding_screen/widgets/onboarding_content.dart';
 import 'package:ai_assistance/utils/constants/colors.dart';
 import 'package:ai_assistance/utils/constants/image_strings.dart';
 import 'package:ai_assistance/utils/constants/sizes.dart';
@@ -113,62 +115,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           ),
         ),
       ),
-    );
-  }
-}
-
-class DotIndicator extends StatelessWidget {
-  const DotIndicator({super.key, this.isActive = false});
-
-  final bool isActive;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      height: ZohSizes.sm,
-      width: isActive ? ZohSizes.spaceBtwSections : ZohSizes.spaceBtwZoh,
-      decoration: BoxDecoration(
-        color: isActive ? ZohColors.primaryColor : Colors.grey,
-        borderRadius: BorderRadius.circular(ZohSizes.xs),
-      ),
-    );
-  }
-}
-
-class OnboardingContent extends StatelessWidget {
-  const OnboardingContent({
-    super.key,
-    required this.image,
-    required this.title,
-    required this.desc,
-  });
-
-  final String image, title, desc;
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      children: [
-        Image(
-          image: AssetImage(image),
-          height: ZohHelperFunction.screenHeight() * .4,
-        ),
-        Spacer(),
-        Text(
-          title,
-          style: Theme.of(
-            context,
-          ).textTheme.titleLarge!.copyWith(fontFamily: 'IBM_Plex_Sans'),
-        ),
-        Text(
-          desc,
-          textAlign: TextAlign.center,
-          style: Theme.of(
-            context,
-          ).textTheme.bodyLarge!.copyWith(fontFamily: 'Roboto'),
-        ),
-        Spacer(),
-      ],
     );
   }
 }
