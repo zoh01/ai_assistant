@@ -37,7 +37,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     OnBoardingModel(
       ZohImageString.aiVoice,
       ZohTextString.aiVoice,
-      ZohTextString.subText,
+      ZohTextString.subVoice,
     ),
     OnBoardingModel(
       ZohImageString.aiImage,
