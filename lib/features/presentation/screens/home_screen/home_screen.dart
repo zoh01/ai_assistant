@@ -1,3 +1,4 @@
+import 'package:ai_assistance/features/data/services/openai_services.dart';
 import 'package:ai_assistance/features/presentation/screens/home_screen/widgets/container_content.dart';
 import 'package:ai_assistance/utils/constants/colors.dart';
 import 'package:ai_assistance/utils/constants/image_strings.dart';
@@ -5,22 +6,73 @@ import 'package:ai_assistance/utils/constants/sizes.dart';
 import 'package:ai_assistance/utils/constants/text_strings.dart';
 import 'package:ai_assistance/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
+import 'package:speech_to_text/speech_recognition_result.dart';
+import 'package:speech_to_text/speech_to_text.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  final speechToText = SpeechToText();
+  String lastWords = '';
+  final OpenAIService openAIService = OpenAIService();
+
+  @override
+  void initState() {
+    initSpeechToText();
+    super.initState();
+  }
+
+  Future<void> initSpeechToText() async {
+    await speechToText.initialize();
+    setState(() {});
+  }
+
+  /// Each time to start a speech recognition session
+  Future<void> startListening() async {
+    await speechToText.listen(onResult: onSpeechResult);
+    setState(() {});
+  }
+
+  Future<void> stopListening() async {
+    await speechToText.stop();
+    setState(() {});
+  }
+
+  void onSpeechResult(SpeechRecognitionResult result) {
+    setState(() {
+      lastWords = result.recognizedWords;
+    });
+  }
+
+  @override
+  void dispose() {
+    speechToText.stop();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.white24,
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         automaticallyImplyLeading: false,
-        leading: Icon(Icons.menu, size: ZohSizes.spaceBtwSections),
+        leading: Icon(
+          Icons.menu,
+          size: ZohSizes.spaceBtwSections,
+          color: Colors.white,
+        ),
         title: Text(
           'Zoh AI',
-          style: Theme.of(
-            context,
-          ).textTheme.headlineSmall!.apply(fontFamily: 'IBM_Plex_Sans'),
+          style: Theme.of(context).textTheme.headlineSmall!.apply(
+            fontFamily: 'IBM_Plex_Sans',
+            color: Colors.white,
+          ),
         ),
         centerTitle: true,
       ),
@@ -59,7 +111,7 @@ class HomeScreen extends StatelessWidget {
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.bodyLarge!.apply(
                       fontFamily: 'Poppins',
-                      color: Colors.black,
+                      color: Colors.white,
                     ),
                   ),
                 ),
@@ -71,6 +123,7 @@ class HomeScreen extends StatelessWidget {
                   fontFamily: 'IBM_Plex_Sans',
                   fontWeight: FontWeight.bold,
                   fontSize: ZohSizes.spaceBtwZoh,
+                  color: Colors.white,
                 ),
               ),
 
@@ -162,7 +215,16 @@ class HomeScreen extends StatelessWidget {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        onPressed: () {},
+        onPressed: () async {
+          if (await speechToText.hasPermission && speechToText.isNotListening) {
+            await startListening();
+          } else if(speechToText.isListening) {
+            await openAIService.isArtPrompAPI(lastWords);
+            await stopListening();
+          } else {
+            initSpeechToText();
+          }
+        },
         backgroundColor: ZohColors.primaryColor,
         child: Icon(Icons.mic, color: Colors.white),
       ),

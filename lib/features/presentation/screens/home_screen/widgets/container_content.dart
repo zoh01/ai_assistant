@@ -41,14 +41,17 @@ class ContainerContent extends StatelessWidget {
                     fontFamily: 'IBMPlexSans-Bold.ttf',
                     fontSize: ZohSizes.spaceBtwZoh,
                     fontWeight: FontWeight.bold,
+                    color: Colors.white
                   )
                 ),
                 Text(
-                  ZohTextString.subText,
+                  subTitle,
                   maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     fontFamily: 'Roboto',
                     fontSize: ZohSizes.md,
+                    color: Colors.white
                   )
                 ),
               ],

@@ -1,0 +1,1 @@
+const openAIAPIKey = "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";
