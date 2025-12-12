@@ -6,8 +6,6 @@ import 'package:ai_assistance/utils/constants/colors.dart';
 import 'package:ai_assistance/utils/constants/image_strings.dart';
 import 'package:ai_assistance/utils/constants/sizes.dart';
 import 'package:ai_assistance/utils/constants/text_strings.dart';
-import 'package:ai_assistance/utils/helpers/helper_functions.dart';
-import 'package:dots_indicator/dots_indicator.dart';
 import 'package:flutter/material.dart';
 
 class OnboardingScreen extends StatefulWidget {
