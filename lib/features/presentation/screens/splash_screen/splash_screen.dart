@@ -31,13 +31,13 @@ class SplashScreen extends StatelessWidget {
                 image: AssetImage(ZohImageString.splashImage),
                 height: ZohHelperFunction.screenHeight() * .3,
               ),
-              SizedBox(height: ZohSizes.spaceBtwSections),
+              SizedBox(height: ZohSizes.spaceBtwSections * 1.2),
               SizedBox(
                 child: DefaultTextStyle(
                   style: TextStyle(
                     color: ZohColors.primaryColor,
                     fontFamily: 'Roboto',
-                    fontSize: ZohSizes.md,
+                    fontSize: ZohSizes.iconXs,
                   ),
                   child: AnimatedTextKit(
                     animatedTexts: [

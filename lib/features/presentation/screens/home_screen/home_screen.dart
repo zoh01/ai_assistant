@@ -112,7 +112,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ),
               ),
-              SizedBox(height: ZohSizes.spaceBtwZoh),
+              SizedBox(height: ZohSizes.defaultSpace),
               FadeInRight(
                 child: Visibility(
                   visible: generatedImageUrl == null,
@@ -151,7 +151,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ),
               ),
-              SizedBox(height: ZohSizes.md),
+              SizedBox(height: ZohSizes.spaceBtwZoh),
               if (generatedImageUrl != null)
                 ClipRRect(
                   borderRadius: BorderRadius.circular(ZohSizes.md),

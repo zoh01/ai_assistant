@@ -86,7 +86,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   ),
                 ],
               ),
-              SizedBox(height: ZohSizes.spaceBtwSections,),
+              SizedBox(height: ZohSizes.spaceBtwSections * 1.2,),
               Row(
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
@@ -94,13 +94,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     onPressed: () {
                       Navigator.push(context, MaterialPageRoute(builder: (context) => HomeScreen()));
                       _pageController.nextPage(
-                        duration: Duration(milliseconds: 400),
+                        duration: Duration(milliseconds: 500),
                         curve: Curves.ease,
                       );
                     },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: ZohColors.primaryColor,
-                      elevation: 5,
+                      elevation: 4,
                     ),
                     child: Icon(
                       Icons.arrow_forward_ios_outlined,
