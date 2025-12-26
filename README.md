@@ -21,4 +21,8 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 
 ## ✨ Features
 ### 🤖 AI Capabilities
-- **Smart Conversations** - Context-aware chat with GPT-4, GPT-3.5, or Gemini
+- **Smart Conversations**: Context-aware chat with GPT-4, GPT-3.5, or Gemini
+- **Image Generation**: Create stunning visuals with DALL-E
+- **Multi-Language Translation**: Translate text instantly between 100+ languages
+- **Code Assistant**: Write, debug, and explain code
+- **Voice Input** Speak your questions naturally
