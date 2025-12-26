@@ -6,8 +6,8 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-A modern, elegant interior design application built with Flutter that brings beautiful design inspiration to your fingertips.
+Your intelligent AI companion powered by advanced language models.
 
-[Features](#-features) • [Installation](#-installation) • [Architecture](#-my-approach) • [Tech Stack](#-tools-and-libraries-used)
+[Features](#-features) • [Installation](#-installation) • [Architecture](#-my-approach) • [Usage](#-usage)
 
 </div>
