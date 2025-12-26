@@ -8,6 +8,11 @@
 
 Your intelligent AI companion powered by advanced language models.
 
-[Features](#-features) • [Installation](#-installation) • [Architecture](#-my-approach) • [Usage](#-usage)
+[Features](#-features) • [Installation](#-installation) • [Usage](#-usage)
 
 </div>
+
+---
+
+## 📖 Introduction
+AI Assistant is a cross-platform mobile app that brings the power of advanced AI models (ChatGPT, DALL-E, Gemini) to your pocket. Have intelligent conversations, generate images, translate languages, and boost your productivity—all in one beautiful, easy-to-use interface.
