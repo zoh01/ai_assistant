@@ -43,3 +43,37 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 - **Local Storage**: Conversations stored securely on your device
 - **API Key Protection**: Your keys are encrypted
 - **No Tracking**: Your data stays private
+
+---
+
+## 🛠️ Tech Stack
+    ```bash
+    # Core
+    flutter: ^3.0.0
+    dart: ^3.0.0
+    
+    # State Management
+    flutter_bloc: ^latest          # State management
+    equatable: ^latest             # Value equality
+    
+    # AI Integration
+    http: ^latest                  # HTTP client
+    dart_openai: ^latest           # OpenAI API
+    
+    # Storage
+    hive: ^latest                  # Local database
+    flutter_secure_storage: ^latest # Secure storage
+    
+    # UI
+    google_fonts: ^latest          # Custom fonts
+    flutter_markdown: ^latest      # Markdown rendering
+    cached_network_image: ^latest  # Image caching
+    lottie: ^latest               # Animations
+    
+    # Utilities
+    speech_to_text: ^latest        # Voice input
+    share_plus: ^latest            # Sharing
+
+---
+
+## 🚀 Installation
