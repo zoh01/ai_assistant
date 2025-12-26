@@ -47,7 +47,6 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 ---
 
 ## 🛠️ Tech Stack
-    ```bash
     # Core
     flutter: ^3.0.0
     dart: ^3.0.0
@@ -77,3 +76,5 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 ---
 
 ## 🚀 Installation
+- Flutter SDK (3.0+)
+- OpenAI API Key ([Get one here](https://platform.openai.com/api-keys))
