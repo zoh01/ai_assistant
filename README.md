@@ -78,3 +78,20 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 ## 🚀 Installation
 - Flutter SDK (3.0+)
 - OpenAI API Key ([Get one here](https://platform.openai.com/api-keys))
+
+## Setup
+    # 1. Clone repository
+    git clone https://github.com/zoh01/ai_assistant.git
+    cd ai_assistant
+    
+    # 2. Install dependencies
+    flutter pub get
+    
+    # 3. Run the app
+    flutter run
+
+## Configuration
+1. Launch the app
+2. Go to **Settings** → **API Keys**
+3. Enter your OpenAI API key
+4. Start chatting!
