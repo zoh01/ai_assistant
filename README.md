@@ -37,4 +37,9 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 - **Dark/Light Mode**: Easy on your eyes, day or night
 - **Clean Design**: Minimal, distraction-free interface
 - **Smooth Animations**: Fluid transitions and interactions
-- **Customizable** Adjust fonts, colors, and themes
+- **Customizable**: Adjust fonts, colors, and themes
+
+### 🔐 Privacy & Security
+- **Local Storage**: Conversations stored securely on your device
+- **API Key Protection**: Your keys are encrypted
+- **No Tracking**: Your data stays private
