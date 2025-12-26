@@ -32,3 +32,9 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 - **Export Chats**: Save conversations as text or PDF
 - **Code Highlighting**: Beautiful syntax highlighting for code blocks
 - **Copy & Share**: Easily copy responses or share them
+
+### 🎨 Interface
+- **Dark/Light Mode**: Easy on your eyes, day or night
+- **Clean Design**: Minimal, distraction-free interface
+- **Smooth Animations**: Fluid transitions and interactions
+- **Customizable** Adjust fonts, colors, and themes
