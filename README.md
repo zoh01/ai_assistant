@@ -26,3 +26,9 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 - **Multi-Language Translation**: Translate text instantly between 100+ languages
 - **Code Assistant**: Write, debug, and explain code
 - **Voice Input** Speak your questions naturally
+
+### 💬 Chat Experience
+- **Message History**: Access all your previous conversations
+- **Export Chats**: Save conversations as text or PDF
+- **Code Highlighting**: Beautiful syntax highlighting for code blocks
+- **Copy & Share**: Easily copy responses or share them
