@@ -114,4 +114,22 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 
 ## 📱 Screenshots
 
+---
+
+## 🏗️ Architecture
+
+Built with **Clean Architecture** and **BLoC** pattern:
+
+    lib/
+    ├── features/
+    │   ├── chat/           # Chat functionality
+    │   ├── image/          # Image generation
+    │   └── settings/       # App settings
+    ├── core/
+    │   ├── utils/          # Utilities
+    │   └── constants/      # Constants
+    └── main.dart
+
+
+
 
