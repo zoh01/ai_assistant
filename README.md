@@ -130,6 +130,9 @@ Built with **Clean Architecture** and **BLoC** pattern:
     │   └── constants/      # Constants
     └── main.dart
 
+---
 
+## 🗺️ Roadmap
+- GPT-4 & GPT-3.5 integration
 
 
