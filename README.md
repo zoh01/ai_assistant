@@ -106,5 +106,7 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 ### Image Creation
     You: "Generate an image of a sunset over mountains"
     AI: [Creates and displays the image]
-
+### Translation
+    You: "Translate 'Hello, how are you?' to French"
+    AI: "Bonjour, comment allez-vous?"
 
