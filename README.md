@@ -98,3 +98,7 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 
 ## 💡 Usage
 ### Basic Chat
+    You: "Explain quantum computing simply"
+    AI: "Quantum computing uses quantum mechanics..."
+### 
+
