@@ -110,3 +110,8 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
     You: "Translate 'Hello, how are you?' to French"
     AI: "Bonjour, comment allez-vous?"
 
+---
+
+## 📱 Screenshots
+
+
