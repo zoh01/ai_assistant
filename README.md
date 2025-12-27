@@ -100,5 +100,11 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 ### Basic Chat
     You: "Explain quantum computing simply"
     AI: "Quantum computing uses quantum mechanics..."
-### 
+### Code Generation    
+    You: "Write a Python function to reverse a string"
+    AI: [Provides code with explanation]
+### Image Creation
+    You: "Generate an image of a sunset over mountains"
+    AI: [Creates and displays the image]
+
 
