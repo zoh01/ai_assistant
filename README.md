@@ -95,3 +95,6 @@ AI Assistant is a cross-platform mobile app that brings the power of advanced AI
 2. Go to **Settings** → **API Keys**
 3. Enter your OpenAI API key
 4. Start chatting!
+
+## 💡 Usage
+### Basic Chat
