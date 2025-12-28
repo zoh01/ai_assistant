@@ -133,11 +133,11 @@ Built with **Clean Architecture** and **BLoC** pattern:
 ---
 
 ## 🗺️ Roadmap
--  GPT-4 & GPT-3.5 integration
--  DALL-E image generation
--  Voice input
--  Multiple AI model support (Claude, Gemini)
--  Conversation folders
--  Cloud sync
--  Custom AI personas
+-  ✅ GPT-4 & GPT-3.5 integration
+-  ✅ DALL-E image generation
+-  ✅ Voice input
+-  📋 Multiple AI model support (Claude, Gemini)
+-  📋 Conversation folders
+-  📋 Cloud sync
+-  📋 Custom AI personas
 
