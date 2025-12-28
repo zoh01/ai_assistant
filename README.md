@@ -157,4 +157,11 @@ Built with **Clean Architecture** and **BLoC** pattern:
     
     # 5. Open Pull Request
 
+---
+
+## 🙏 Acknowledgments
+- [OpenAI](https://openai.com) - For powerful AI models
+- [Flutter](https://flutter.dev) - For the amazing framework
+- Open Source Community - For incredible packages
+
 
