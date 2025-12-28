@@ -199,8 +199,5 @@ This project is licensed under the MIT License - see LICENSE file.
 
 ### Built with ❤️ using Flutter
 ⭐ Star this repo if you find it helpful!
-![Firebase](https://img.shields.io/github/stars/zoh01/ai_assistant?style=social)
-![Firebase](https://img.shields.io/github/forks/zoh01/ai_assistant?style=social)
-
 
 </div>
