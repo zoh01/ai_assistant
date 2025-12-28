@@ -185,4 +185,22 @@ Project Link: [https://github.com/zoh01/ai_assistant](https://github.com/zoh01/a
 ## 📄 License
 This project is licensed under the MIT License - see LICENSE file.
 
+    MIT License
+    
+    Copyright (c) 2025 [Adebayo Wariz]
+    
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction...
 
+---
+
+<div align="center">
+
+### Built with ❤️ using Flutter
+⭐ Star this repo if you find it helpful!
+![Firebase](https://img.shields.io/github/stars/zoh01/ai_assistant?style=social)
+![Firebase](https://img.shields.io/github/forks/zoh01/ai_assistant?style=social)
+
+
+</div>
