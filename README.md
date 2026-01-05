@@ -1,4 +1,4 @@
-# AI Assistant 🤖
+# 🤖 AI Assistant 
 
 <div align="center">
 
