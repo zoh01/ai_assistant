@@ -198,6 +198,5 @@ This project is licensed under the MIT License - see LICENSE file.
 <div align="center">
 
 ### Built with ❤️ using Flutter
-⭐ Star this repo if you find it helpful!
 
 </div>
