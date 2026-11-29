@@ -188,8 +188,7 @@ This project is licensed under the MIT License - see LICENSE file.
     MIT License
     
     Copyright (c) 2025 [Adebayo Wariz]
-    
-    Permission is hereby granted, free of charge, to any person obtaining a copy
+
 
 ---
 
