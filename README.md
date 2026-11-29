@@ -186,8 +186,6 @@ Project Link: [https://github.com/zoh01/ai_assistant](https://github.com/zoh01/a
 This project is licensed under the MIT License - see LICENSE file.
 
     MIT License
-    
-    Copyright (c) 2025 [Adebayo Wariz]
 
 
 ---
